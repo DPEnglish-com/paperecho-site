@@ -15,7 +15,7 @@ PaperEcho.apk
 - [ ] (可选)在下方记录 SHA-256 供用户校验:
 
 ```text
-SHA-256: 93fb769c9d208f6990cbfb106a590ecd74718186875afbb8f906585ecca36306
+SHA-256: 2c045e2910fa770e20dc9db155f17aecd673ad5da0322702efa5d8ca12c56c8b
 ```
 
 
